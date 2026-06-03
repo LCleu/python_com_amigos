@@ -1,6 +1,6 @@
 # 🧠 PYTHON DOS AMIGOS
 
-Repositório colaborativo para estudos de programação em **Python** e **C**.  
+Repositório colaborativo para estudos de programação em **Python**.  
 Aqui praticamos **Git**, **GitHub**, e **revisão de código** em grupo.
 
 ---
@@ -35,7 +35,7 @@ Implementar operações básicas:
 - Raiz quadrada
 - Fatorial
 
-Cada membro pode fazer sua versão em **Python** ou **C**.
+Cada membro deve fazer sua versão em **Python** e subir para o repositório.
 
 ---
 
