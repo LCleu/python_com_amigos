@@ -31,7 +31,7 @@ def soma(a, b):
 
 #Subtração
 def subtracao(a, b):
-    return
+    return a - b
 #Multiplicação
 def multiplicacao(a, b):
     return
