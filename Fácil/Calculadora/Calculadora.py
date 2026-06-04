@@ -37,11 +37,11 @@ def multiplicacao(a, b):
     return
 #Divisão
 def divisao(dividendo, divisor):
-    return dividendo / divisor 
+    return dividendo / divisor
 #Exponenciação
 
 def exponenciacao(base, expoente):
-    return
+    return 
 #Raiz Quadrada  
 def raizes(num, raiz):
     return
