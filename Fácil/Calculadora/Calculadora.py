@@ -37,7 +37,7 @@ def multiplicacao(a, b):
     return
 #Divisão
 def divisao(dividendo, divisor):
-    return
+    return dividendo / divisor 
 #Exponenciação
 
 def exponenciacao(base, expoente):
